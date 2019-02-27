@@ -1,0 +1,1 @@
+Clever IQ is a comprehensive adaptive learning platform that enables users to intelligently interact with comprehensive computerized algorithms to further their learning experience and expand their knowledge and understanding of newly emerging technological advancements.
